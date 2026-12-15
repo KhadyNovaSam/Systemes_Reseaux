@@ -1,0 +1,7 @@
+*.cred
+*.secret
+*.key
+*.pem
+.env
+credentials*
+*.pcap
